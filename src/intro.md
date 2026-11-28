@@ -7,7 +7,8 @@
 
 The people of Tehachapi Valley are good people, and they naturally flock to
 distributed and open communication systems. Those who don't, usually don't stay
-up here too long.
+up here too long. Tehachapi was home to some of the largest distributed
+alternative newspapers in the 1990s, it's baked into the culture.
 
 Various folks through the years have expressed interest in
 [Meshtastic](meshtastic.md) in the Tehachapi area. I have been running
@@ -34,5 +35,5 @@ If something needs correcting, please open an [issue] or send a change to the
 [issue]: https://github.com/tehachapi-hams/mesh/issues
 [book's repository]: https://github.com/tehachapi-hams/mesh
 
-[^thanks]: A few people have done a lot for the local mesh lately. I'll name
-    them once they've said it's okay.
+[^thanks]: A few people have done a lot for the local mesh lately. I'd like to
+    name them once they've said it's okay.

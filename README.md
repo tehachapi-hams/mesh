@@ -2,8 +2,8 @@
 
 ## About
 
-[Read the Tehachapi Mesh guide](https://tehachapi-hams.github.io/mesh/).
-Local mesh activity is coordinated on the
+- **[Read the Tehachapi Mesh guide](https://tehachapi-hams.github.io/mesh/).**
+- Local mesh activity is coordinated on the
 [tehachapi-hams](https://groups.io/g/tehachapi-hams) mailing list.
 
 ## Edit and preview locally
