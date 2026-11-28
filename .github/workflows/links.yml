@@ -29,4 +29,5 @@ jobs:
             --scheme http
             --scheme https
             --root-dir '${{ github.workspace }}/book'
+            ${{ github.event.repository.private && '--exclude "^https://tehachapi-hams[.]github[.]io/mesh/?$"' || '' }}
             'book/**/*.html'
