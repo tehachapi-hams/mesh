@@ -1,4 +1,12 @@
 [book]
+title = "Tehachapi Mesh"
 authors = []
 language = "en"
 src = "src"
+
+[output.html]
+site-url = "https://tehachapi-hams.github.io/mesh/"
+
+[output.html.fold]
+enable = true
+level = 2
