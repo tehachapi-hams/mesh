@@ -21,7 +21,7 @@ can experiment with other deployed nodes.
 By late 2025, I was too busy to keep things up and dropped off. [MeshCore]
 caught on, several new repeater sites went up, and the network is still growing
 with our neighboring communities. MeshCore is where most of the activity is
-today.[^thanks]
+today. Huge thanks to Zack (W9UOI) for much of this effort. [^thanks]
 
 Coordination is done via the [tehachapi-hams](https://groups.io/g/tehachapi-hams)
 mailing list. There's no requirement to coordinate, but it's recommended if
@@ -36,4 +36,4 @@ If something needs correcting, please open an [issue] or send a change to the
 [book's repository]: https://github.com/tehachapi-hams/mesh
 
 [^thanks]: A few people have done a lot for the local mesh lately. I'd like to
-    name them once they've said it's okay.
+    name them once they've all said it's okay.
