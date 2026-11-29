@@ -18,4 +18,12 @@ the command below and reboot the node to apply the change.
 set radio 910.525,62.5,7,5
 ```
 
-More details about the local network are coming soon.
+## Maps (externally hosted and manged)
+
+> [!WARNING]
+> These are externally hosted and managed services.
+
+- [waev - tehachapi](https://waev.app/#/live-map/@35.09605,-118.59436,10.41z)
+- [wcmesh - central valley](https://livemap.wcmesh.com/centralvalley/)
+
+**More details about the local network are coming soon.**
