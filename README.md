@@ -16,12 +16,15 @@ Use the same tool versions as CI for reproducible checks.
 | rumdl | 0.3.8 | [Install rumdl](https://github.com/rvben/rumdl#installation) |
 | lychee | 0.24.2 | [Install lychee](https://lychee.cli.rs/guides/getting-started/) |
 
-Install stable Rust for the `rustdoc` test runner.
+Install stable Rust for the theme installer and `mdbook test`.
 [Install Rust](https://rust-lang.org/tools/install/)
 
-From the repository root, start a live preview in your browser.
+From the repository root, install the theme and start a live preview.
 
 ```sh
+cargo install --locked --git https://github.com/tehachapi-hams/mdbook-thams.git \
+  --branch main mdbook-thams
+mdbook-thams install .
 mdbook serve --open
 ```
 
@@ -44,6 +47,16 @@ lychee --config lychee.toml --cache=false --offline \
 3. Open a chapter and run `markdown: open preview to the side` from the
    command palette. For the full booklet preview, run `mdbook serve --open`
    in Zed's terminal. Run the checks above there before submitting edits.
+
+## Theme maintenance
+
+Local setup and CI build `mdbook-thams` from its `main` branch. The
+installer generates the files in `theme/`.
+[Theme repository](https://github.com/tehachapi-hams/mdbook-thams)
+
+Keep the mdBook version used by CI aligned with the version required by
+the installer. If it reports a conflict, review the generated files before
+removing them and running `mdbook-thams install .` again.
 
 ## License
 

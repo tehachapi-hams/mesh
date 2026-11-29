@@ -6,6 +6,10 @@ src = "src"
 
 [output.html]
 site-url = "https://tehachapi-hams.github.io/mesh/"
+theme = "theme"
+default-theme = "navy"
+preferred-dark-theme = "navy"
+additional-css = ["theme/thams.css"]
 
 [output.html.fold]
 enable = true

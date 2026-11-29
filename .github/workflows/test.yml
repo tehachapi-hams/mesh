@@ -9,14 +9,14 @@ permissions:
   contents: read
 
 jobs:
-  test:
-    name: Test
+  lint:
+    name: Lint Markdown
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Lint Markdown
+      - name: Run rumdl
         uses: rvben/rumdl@cf01e14c3191e771caaaf2e3d79e2f3cc556453d # v0.3.8
         with:
           version: '0.3.8'
@@ -24,9 +24,15 @@ jobs:
           config: .rumdl.toml
           report-type: annotations
           fail-on-error: false
-      - name: Install stable Rust
-        uses: dtolnay/rust-toolchain@stable
-      - name: Install mdBook
+
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install mdBook and thams
         uses: ./.github/actions/setup-mdbook
       - name: Test book
         run: rustup run stable mdbook test
