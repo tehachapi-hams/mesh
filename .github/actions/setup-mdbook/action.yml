@@ -1,10 +1,17 @@
-name: Setup mdBook
-description: Install the pinned mdBook release
+name: Setup mdBook and thams
+description: Install mdBook and generate the theme from the thams main branch
 runs:
   using: composite
   steps:
+    - name: Install stable Rust
+      uses: dtolnay/rust-toolchain@stable
     - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
       with:
         tool: mdbook@0.5.4
         checksum: true
         fallback: cargo-install
+    - name: Install thams from Git
+      shell: bash
+      run: |
+        cargo install --locked --git https://github.com/tehachapi-hams/mdbook-thams.git --branch main mdbook-thams
+        mdbook-thams install .
