@@ -11,6 +11,7 @@ respect-gitignore = true
 # Rule-specific configurations
 [MD013]
 line-length = 80
+ignore-link-urls = true
 code-blocks = false
 tables = false
 headings = true
