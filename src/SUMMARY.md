@@ -23,7 +23,7 @@
   - [Internet Protocol](./internet-protocol.md)
     - [802.11ah (HaLow)](./halow.md)
     - [OpenMANET](./openmanet.md)
-    - [Ronja](./ronja.md)
+    - [Free Space Optical Communication](./fsoc.md)
     - [Avian Carriers](./avian-carriers.md)
 
 - [Tehachapi Topology](./topology.md)

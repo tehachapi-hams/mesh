@@ -14,3 +14,6 @@ additional-css = ["theme/thams.css"]
 [output.html.fold]
 enable = true
 level = 2
+
+[output.html.redirect]
+"/ronja.html" = "fsoc.html#ronja-reasonable-optical-near-joint-access"
