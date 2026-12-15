@@ -19,6 +19,7 @@
         - [Location](./meshtastic/location.md)
     - [LoRaWAN](./lorawan.md)
     - [Reticulum](./reticulum.md)
+    - [DECT NR+](./dect-nr-plus.md)
     - [Digital NVIS](./digital-nvis.md)
   - [Internet Protocol](./internet-protocol.md)
     - [802.11ah (HaLow)](./halow.md)
